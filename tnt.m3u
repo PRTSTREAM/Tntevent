@@ -21,6 +21,32 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+EXTINF:-1 group-title="Sports" tvg-logo="https://play-lh.googleusercontent.com/Qhs1jcocO2FenxF7j5DBVn-3lQV3cPhnsJCfeo3fAvEPzdsUx1RCb8Ka956B_ZEhAA8",A Sports HD (720)
+https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.imgur.com/RDRTfkg.png",Sky sports cricket
+https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F7c13a51576b9ff2601f08f5d57dd5169%2Findex.m3u8%3Fs%3DESeK2qWTROnqUU-EqdtYBw%26e%3D2075227853%26scheme%3Dhttps
+#EXTINF:-1 group-title="Sports" tvg-logo="https://cdn.skymedia.co.uk/wp-content/uploads/2020/09/Sky-Sports-Mix-2020-logo-250.png",Sky sport mix
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+#EXTINF:-1 group-title="Sports" tvg-logo="https://cdn.skymedia.co.uk/wp-content/uploads/2020/09/Sky-Sports-F1-2020-logo-250.png",Sky sport f1
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.imgur.com/gdwDYcl.png",SKY SPORT PREMIER LEAGUE
+https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2Fe5bacac3b8e730791d4cab20ae81cd8f%2Findex.m3u8%3Fs%3DfdwVAdW4mvcVhTjZJv_l9A%26e%3D2074182388%26scheme%3Dhttps
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.imgur.com/99hU51a.png",SKY SPORT F1 HD
+https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F1fd968ce15629416dbc4e45f2b4fcf11%2Findex.m3u8%3Fs%3DMrQin7S7T60B0aVtIWktUQ%26e%3D2074182008%26scheme%3Dhttps
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.imgur.com/aJYeDGG.png",SKY SPORTS GOLF HD
+https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2Fa7a17d6b994f02a80aebd69435266b58%2Findex.m3u8%3Fs%3DKZFhCRiUQckRYG9a41JAHw%26e%3D2075227990%26scheme%3Dhttps
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.imgur.com/CPxTAMJ.png",SKY SPORTS RACING HD
+https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F362d68a2d5d5b48dbf23522573e64d57%2Findex.m3u8%3Fs%3D6bnWD3PZMSkhKk60sdV4sg%26e%3D2075228089%26scheme%3Dhttps
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.imgur.com/H8eMXvf.png",SKY SPORT TENNIS HD
+https://crimson-dew-93bb.prtstream.workers.dev/?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F5f5dc9d64b43dfc740e92f2bdf2b0d38%2Findex.m3u8%3Fs%3DwGBhgILq0m_ruFoAZOBOBw%26e%3D2074182087%26scheme%3Dhttps
 
 #EXTINF:-1 group-title="Sports" tvg-logo="https://iili.io/Ctl120x.png",TNT Sports 4
 #KODIPROP:inputstream.adaptive.license_type=clearkey
